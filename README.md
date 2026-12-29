@@ -9,7 +9,7 @@ On a phone, hold it sideways. To install it, open the browser menu and choose *A
 ## What you can play
 - **Kick Off:** 11 v 11 matches with real rules: offside, fouls, cards, free kicks, penalties, VAR and added time
 - **World leagues:** 35 fictional leagues from 27 countries, 630 clubs, promotion and relegation
-- **Careers:** manager, player, your own club, and referee, from the first day to a farewell that depends on what you won. As the referee you judge fouls, dives and tight offside flags, and teams remember your mistakes
+- **Careers:** manager, player, your own club, and referee, from the first day to a farewell that depends on what you won. As the referee you judge fouls, dives and tight offside flags, teams remember your mistakes, and your two assistants learn with you
 - **Play offline:** one download (about 43 MB) and the whole game works without a connection
 - **Compete:** full league seasons, cups and international tournaments, with an opening film before every final
 - **4 v 4:** indoor arenas with boards, cards and video checks
