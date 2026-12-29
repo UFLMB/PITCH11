@@ -9,8 +9,8 @@ On a phone, hold it sideways. To install it, open the browser menu and choose *A
 ## What you can play
 - **Kick Off:** 11 v 11 matches with real rules: offside, fouls, cards, free kicks, penalties, VAR and added time
 - **World leagues:** 35 fictional leagues from 27 countries, 630 clubs, promotion and relegation
-- **Careers:** manager, player, your own club, and referee
-- **Compete:** full league seasons, cups and international tournaments
+- **Careers:** manager, player, your own club, and referee, from the first day to a farewell that depends on what you won
+- **Compete:** full league seasons, cups and international tournaments, with an opening film before every final
 - **4 v 4:** indoor arenas with boards, cards and video checks
 - **Training:** 9 drills and a tutorial
 - **Challenges:** daily tasks, and your own that you can share by link
@@ -25,9 +25,12 @@ On a phone, hold it sideways. To install it, open the browser menu and choose *A
 | Through ball | T-PASS | I | Y / △ |
 | Lob / slide | Swipe PASS up | J | X / □ |
 | Sprint | Hold DASH | Shift | RT / R2 |
+| Skill moves | Swipe or double tap DASH | U, O, P, also with Space or E | Right stick, also with RB or LT |
+| Close control | Joystick half way | Hold E | Hold LT / L2 |
+| Help your keeper | Swipe on the pitch when they shoot | Arrow keys | Right stick |
 | Pause | Pause button | Esc | Menu |
 
-You can swipe the buttons for curled shots, chips and skill moves. Every move is explained in the game under **How to Play**, and the keys and the controller layout can be changed in **Settings**.
+On a phone, swipe the buttons for curled shots, chips and eleven skill moves. **Free kicks, corners and penalties** can be swiped, or aimed with a target, a power bar and the spot where you hit the ball. Every move is explained in the game under **How to Play**, and the keys and the controller layout can be changed in **Settings**.
 
 ## Good to know
 - **Your progress** saves itself on your device. Use *Settings → Save Data* to move it to another one.
@@ -36,6 +39,8 @@ You can swipe the buttons for curled shots, chips and skill moves. Every move is
 - **Slow phone?** Choose a lower quality in *Settings → Visuals*.
 
 ## About
+Created by Player208. Assisted by Claude, an AI assistant by Anthropic.
+
 All leagues, clubs, players, crests, shirts and stadiums in the game are fictional. Any similarity to real people is a coincidence. PITCH11 is an independent project and is not affiliated with or endorsed by any football league, club, federation or game publisher.
 
 ## Licence

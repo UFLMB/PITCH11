@@ -11,3 +11,4 @@ Third-party components keep their own licences:
 - Three.js r128: MIT (vendor/three-LICENSE.txt)
 - Barlow Condensed: SIL Open Font License (vendor/fonts/LICENSE.txt)
 - Grass and jersey textures by Poly Haven: CC0
+- Commentary voices made with Kokoro-82M by hexgrad: Apache License 2.0
