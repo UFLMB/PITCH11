@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "pitch11-c0fb5"
+  },
+  "targets": {
+    "pitch11-c0fb5": {
+      "hosting": {
+        "pitch11-play": [
+          "pitch11-play"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
