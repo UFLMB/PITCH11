@@ -35,7 +35,7 @@ On a phone, swipe the buttons for curled shots, chips and eleven skill moves. **
 
 ## Good to know
 - **Your progress** saves itself on your device. Use *Settings → Save Data* to move it to another one.
-- **Your own names and crests:** *Settings → My Names*. They stay on your device.
+- **Your own names and crests:** *Settings → My Names*. They stay on your device. A filter blocks rude words and links.
 - **Your own teams:** *Home → Import* loads a CSV file. `teams-sample.csv` shows the format.
 - **Slow phone?** Choose a lower quality in *Settings → Visuals*.
 
